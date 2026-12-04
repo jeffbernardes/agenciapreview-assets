@@ -1,6 +1,6 @@
 (function(){
 if(location.pathname.indexOf('fotos-para-medicos')<0)return;
-var LIVE=false;
+var LIVE=true;
 var on=LIVE||/[?&]pv_med=1/.test(location.search);
 if(!on)return;
 document.documentElement.classList.add('pvm-on');
