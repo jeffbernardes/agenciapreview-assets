@@ -37,7 +37,7 @@ phone_medicos:clean(val('phone'),60),
 especialidade_medicos:clean(val('specialty'),160),
 tipo_producao_medicos:clean(val('productionType'),180),
 numero_pessoas_medicos:clean(val('peopleCount'),180),
-local_preferido_medicos:clean(val('preferredLocation'),120),
+local_preferido_medicos:(function(l){return l==='Estúdio da Preview'?'Estúdio Preview':(l||'A definir')})(clean(val('preferredLocation'),120)),
 prazo_medicos:clean(val('deadline'),180),
 objetivo_medicos:clean(val('objective'),3000),
 consentimento_medicos:document.getElementById('consent').checked
