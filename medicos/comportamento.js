@@ -55,6 +55,7 @@ if(m.success===true){
 btn.disabled=true;btn.textContent='Solicitação enviada ✓';
 show('Solicitação enviada. Nossa equipe entrará em contato em horário comercial.','success');
 pvSend({type:'preview:leadOk',form:'medicos'});
+try{if(!window.__pvMedLead){window.__pvMedLead=1;(window.dataLayer=window.dataLayer||[]).push({event:'lead',formName:'Fotos para Médicos',origin:'site-medicos'})}}catch(x){}
 return}
 busy(false);show(m.message||'Não foi possível enviar sua solicitação agora. Tente novamente.','error');
 });
@@ -82,6 +83,9 @@ lb.innerHTML='<button class="pvm-lb-close" type="button" aria-label="Fechar foto
 lb.addEventListener('click',function(e){if(e.target.closest('.pvm-lb-close')||e.target===lb)close();else if(e.target.closest('.pvm-lb-prev')){idx=(idx-1+figs.length)%figs.length;render()}else if(e.target.closest('.pvm-lb-next')){idx=(idx+1)%figs.length;render()}});
 document.getElementById('pvm-1').appendChild(lb);render();document.addEventListener('keydown',key);lb.querySelector('.pvm-lb-close').focus({preventScroll:true})}
 figs.forEach(function(f,i){var b=f.querySelector('button');if(b)b.addEventListener('click',function(){open(i)})});
+var vid=document.querySelector('.pvm video.medx-video-media');var vs=vid&&vid.querySelector('source[data-src]');
+function vgo(){if(!vs||vs.src)return;var u=vs.getAttribute('data-src');if(innerWidth<=900)u=u.replace('hd_1920_1080','sd_960_540');vs.src=u;vid.load();var pp=vid.play();if(pp&&pp.catch)pp.catch(function(){})}
+if(vs){if('IntersectionObserver' in window){var vio=new IntersectionObserver(function(en){if(en.some(function(x){return x.isIntersecting})){vio.disconnect();vgo()}},{rootMargin:'400px 0px'});vio.observe(vid)}else vgo()}
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
