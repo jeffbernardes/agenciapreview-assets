@@ -1,0 +1,384 @@
+[
+ {
+  "file": "codigo/post.js",
+  "ids": [
+   "47eaa6bf-3a73-4d64-8fdf-738e51cffaca",
+   "9044a81a-eec6-431e-9af2-bee1d8bfa54f",
+   "bd1f77dc-53b0-4c2a-85f0-e9a03c0fdd17",
+   "7d6d969b-e2bf-4a9f-8196-cdb5aaf83f70"
+  ],
+  "names": [
+   "PV-POST 1/4 css",
+   "PV-POST 2/4 dados A",
+   "PV-POST 3/4 dados B",
+   "PV-POST 4/4 script"
+  ],
+  "bytes": 46062
+ },
+ {
+  "file": "codigo/pv-post-5-css-ajuste.js",
+  "ids": [
+   "5003c677-c2a1-4ebd-9a86-bdfbe1b1bbad"
+  ],
+  "names": [
+   "PV-POST 5 css ajuste"
+  ],
+  "bytes": 13129
+ },
+ {
+  "file": "codigo/pv-post-6-rotulos-e-chamadas.js",
+  "ids": [
+   "3c25fe4d-32d0-472d-8a05-92a60078833b"
+  ],
+  "names": [
+   "PV-POST 6 rotulos e chamadas"
+  ],
+  "bytes": 11849
+ },
+ {
+  "file": "codigo/pv-blog-1-barra-categorias-centralizada.js",
+  "ids": [
+   "2f8273e1-d085-492d-becc-291593bdb4ad"
+  ],
+  "names": [
+   "PV-BLOG 1 barra categorias centralizada"
+  ],
+  "bytes": 9423
+ },
+ {
+  "file": "codigo/pv-home-ultimos-posts.js",
+  "ids": [
+   "321c2da2-7699-45c5-bb5c-1112399d845b"
+  ],
+  "names": [
+   "PV-HOME ultimos posts"
+  ],
+  "bytes": 4621
+ },
+ {
+  "file": "codigo/pv-blog-3-destaque-sem-corte.js",
+  "ids": [
+   "915dad91-0a37-40bb-8402-cb9511bfdae9"
+  ],
+  "names": [
+   "PV-BLOG 3 destaque sem corte"
+  ],
+  "bytes": 3782
+ },
+ {
+  "file": "codigo/pv-blog-5-inscricao-popup.js",
+  "ids": [
+   "4eeeeb83-20dc-48b8-b398-2359bcf8a60b"
+  ],
+  "names": [
+   "PV-BLOG 5 inscricao popup"
+  ],
+  "bytes": 6655
+ },
+ {
+  "file": "codigo/pv-blog-6-card-novos-artigos-tablet.js",
+  "ids": [
+   "0eaef83a-2464-4e09-bff9-5d7a3d54e3ff"
+  ],
+  "names": [
+   "PV-BLOG 6 card novos artigos tablet"
+  ],
+  "bytes": 3191
+ },
+ {
+  "file": "codigo/pv-eventos-cabecalho-da-pagina.js",
+  "ids": [
+   "08b95bfa-dda4-4ca3-8218-8744b1e8259c"
+  ],
+  "names": [
+   "PV-EVENTOS cabecalho da pagina"
+  ],
+  "bytes": 4411
+ },
+ {
+  "file": "codigo/pv-eventos-2-popup-fotos-fronteiras.js",
+  "ids": [
+   "9794357a-1dbd-42bb-890a-36e2cf5654f0"
+  ],
+  "names": [
+   "PV-EVENTOS 2 popup fotos Fronteiras"
+  ],
+  "bytes": 11834
+ },
+ {
+  "file": "codigo/pv-eventos-3-popups-coca-e-health.js",
+  "ids": [
+   "807fe2fc-8338-4cc0-b4d1-fd0e7cc334c3"
+  ],
+  "names": [
+   "PV-EVENTOS 3 popups Coca e Health"
+  ],
+  "bytes": 9257
+ },
+ {
+  "file": "codigo/perf-ce.js",
+  "ids": [
+   "01bee5c5-7b02-4b5e-9522-951ccbbbea8f",
+   "9c9679c2-de64-4212-908c-22a00f2ad4b6"
+  ],
+  "names": [
+   "PV-PERF CE css podado 1-2",
+   "PV-PERF CE css podado 2-2 e carregador"
+  ],
+  "bytes": 28813
+ },
+ {
+  "file": "codigo/pv-obrigado-ajustes-da-pagina.js",
+  "ids": [
+   "2836e35b-df37-4658-a3da-976f8cc6a453"
+  ],
+  "names": [
+   "PV-OBRIGADO ajustes da pagina"
+  ],
+  "bytes": 3224
+ },
+ {
+  "file": "codigo/pv-yt-prova-social-facade.js",
+  "ids": [
+   "6edb55f7-14d7-42f0-b1c9-4a3d575ca01b"
+  ],
+  "names": [
+   "PV-YT Prova social facade"
+  ],
+  "bytes": 6371
+ },
+ {
+  "file": "codigo/pv-pg-projetos-recentes-facade.js",
+  "ids": [
+   "a133341a-0951-4c89-ab4a-73b2d123847f"
+  ],
+  "names": [
+   "PV-PG Projetos recentes facade"
+  ],
+  "bytes": 4928
+ },
+ {
+  "file": "codigo/pv-logo-logotipos-nitidos-e-cedo.js",
+  "ids": [
+   "ccfb1f02-a89e-4a73-8e4e-dc57200a4956"
+  ],
+  "names": [
+   "PV-LOGO logotipos nitidos e cedo"
+  ],
+  "bytes": 2012
+ },
+ {
+  "file": "codigo/ph.js",
+  "ids": [
+   "62910937-4a31-4619-8ea0-fade7ac25dff",
+   "78889a88-4b3b-4728-b72a-124b293b939c",
+   "d9d3ce03-0fb9-4c2d-8884-68d2360ab943"
+  ],
+  "names": [
+   "PV-PH 1 dados CSS home",
+   "PV-PH 2 dados CSS home",
+   "PV-PH 3 carregador CSS home"
+  ],
+  "bytes": 20968
+ },
+ {
+  "file": "codigo/perf-rc.js",
+  "ids": [
+   "f008509e-c483-4602-a0c4-60acb10a975e",
+   "9eb16ff1-fb24-491e-9b42-3e4d512ba2b2",
+   "1daa3c77-5e94-48a9-94b5-838b64b96999",
+   "87f864f4-98d3-4311-894e-582fc0265e96"
+  ],
+  "names": [
+   "PV-PERF RC 1 dados CSS",
+   "PV-PERF RC 2 dados CSS",
+   "PV-PERF RC 3 dados CSS",
+   "PV-PERF RC 4 carregador CSS"
+  ],
+  "bytes": 35131
+ },
+ {
+  "file": "codigo/pv-val-head-reserva-de-espaco.js",
+  "ids": [
+   "66992a23-3ad0-416d-bd00-d77ac9c52fca"
+  ],
+  "names": [
+   "PV-VAL head reserva de espaco"
+  ],
+  "bytes": 2087
+ },
+ {
+  "file": "codigo/pv-val-head-reserva-de-espaco-podcast.js",
+  "ids": [
+   "3ef236d6-057c-4e31-858d-239630e06924"
+  ],
+  "names": [
+   "PV-VAL head reserva de espaco Podcast"
+  ],
+  "bytes": 2527
+ },
+ {
+  "file": "codigo/perf-pc.js",
+  "ids": [
+   "7d1365b5-a764-4e6c-b5c5-44bace960f81",
+   "1e04c8aa-6df0-49fe-8ebb-7d78be5216b7",
+   "da425486-7544-4190-866f-20ca047d5498"
+  ],
+  "names": [
+   "PV-PERF PC 1 dados CSS",
+   "PV-PERF PC 2 dados CSS",
+   "PV-PERF PC 3 carregador CSS"
+  ],
+  "bytes": 38527
+ },
+ {
+  "file": "codigo/pv-hero-pc-botoes-mobile.js",
+  "ids": [
+   "db951f4c-0fc0-4e20-bd96-18d70a5b0d93"
+  ],
+  "names": [
+   "PV-HERO PC botoes mobile"
+  ],
+  "bytes": 9101
+ },
+ {
+  "file": "codigo/pv-retrato-cabecalho-unico.js",
+  "ids": [
+   "edba37b2-606a-4924-920a-9716df94f409"
+  ],
+  "names": [
+   "PV-RETRATO cabecalho unico"
+  ],
+  "bytes": 2315
+ },
+ {
+  "file": "codigo/pv-cabecalho-tamanho-do-menu-13px.js",
+  "ids": [
+   "046765e3-d13e-48f8-be52-eeefb3904205"
+  ],
+  "names": [
+   "PV-CABECALHO tamanho do menu 13px"
+  ],
+  "bytes": 3277
+ },
+ {
+  "file": "codigo/pv-podcast-cabecalho-3-itens.js",
+  "ids": [
+   "93ed5f82-da0c-476c-b8a7-99aaa6f3bcc6"
+  ],
+  "names": [
+   "PV-PODCAST cabecalho 3 itens"
+  ],
+  "bytes": 13830
+ },
+ {
+  "file": "codigo/pv-cards-popup-de-video-e-hover-eventos-institucional-e-podc.js",
+  "ids": [
+   "256e951d-bcf8-45c5-9dac-1ca976879192"
+  ],
+  "names": [
+   "PV-CARDS popup de video e hover (Eventos, Institucional e Podcast)"
+  ],
+  "bytes": 14639
+ },
+ {
+  "file": "codigo/pv-eventos-ancora-card-cobertura-fotografica.js",
+  "ids": [
+   "bef1efe7-da51-4f75-937d-a269ee44e480"
+  ],
+  "names": [
+   "PV-EVENTOS ancora card Cobertura Fotografica"
+  ],
+  "bytes": 2838
+ },
+ {
+  "file": "codigo/pv-podcast-cabecalho-medidas-do-projeto.js",
+  "ids": [
+   "f05091e4-ed98-4710-a462-abe6471798a3"
+  ],
+  "names": [
+   "PV-PODCAST cabecalho medidas do projeto"
+  ],
+  "bytes": 14660
+ },
+ {
+  "file": "codigo/pv-transmissao-seguranca-tecnica-alinhamento.js",
+  "ids": [
+   "94a3694c-a6fd-4c5c-8f14-c51599835ba2"
+  ],
+  "names": [
+   "PV-TRANSMISSAO seguranca tecnica alinhamento"
+  ],
+  "bytes": 9320
+ },
+ {
+  "file": "codigo/pv-transmissao-menu-cabecalho-13px.js",
+  "ids": [
+   "7d46bdcb-fced-42d3-b155-3bc3ceff1355"
+  ],
+  "names": [
+   "PV-TRANSMISSAO menu cabecalho 13px"
+  ],
+  "bytes": 7180
+ },
+ {
+  "file": "codigo/pv-val-head-reserva-de-espaco-conteudo-recorrente.js",
+  "ids": [
+   "77de681a-d090-4324-8b51-7ec04f27f5d3"
+  ],
+  "names": [
+   "PV-VAL head reserva de espaco Conteudo Recorrente"
+  ],
+  "bytes": 9738
+ },
+ {
+  "file": "codigo/pv-rec-pop-popup-conteudo-recorrente-podcast.js",
+  "ids": [
+   "95d41c44-076a-4ece-8120-3dd77814381c"
+  ],
+  "names": [
+   "PV-REC-POP popup Conteudo Recorrente (Podcast)"
+  ],
+  "bytes": 6476
+ },
+ {
+  "file": "codigo/adv-pagina-advogados-largura-total-altura-automatica-sem-cab.js",
+  "ids": [
+   "667c405b-8cd4-404c-94bc-086f2361e3fd"
+  ],
+  "names": [
+   "ADV pagina advogados: largura total, altura automatica, sem cabecalho (so nessa pagina)"
+  ],
+  "bytes": 11572
+ },
+ {
+  "file": "codigo/pv-val-js-posicionamento-e-ctas.js",
+  "ids": [
+   "7ed058e8-89c1-433f-b7ef-90c5cac38fc8"
+  ],
+  "names": [
+   "PV-VAL js posicionamento e CTAs"
+  ],
+  "bytes": 4106
+ },
+ {
+  "file": "codigo/pv-val-js-posicionamento-e-ctas-podcast.js",
+  "ids": [
+   "23fcdce3-1624-4bd6-9c71-39a81dc9c113"
+  ],
+  "names": [
+   "PV-VAL js posicionamento e CTAs Podcast"
+  ],
+  "bytes": 8100
+ },
+ {
+  "file": "codigo/pv-val-js-posicionamento-e-ctas-conteudo-recorrente.js",
+  "ids": [
+   "4c75959a-25b7-495b-b7e4-855172db235d"
+  ],
+  "names": [
+   "PV-VAL js posicionamento e CTAs Conteudo Recorrente"
+  ],
+  "bytes": 5028
+ }
+]
